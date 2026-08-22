@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm lina</h1>
+<h1 align="center">Hi 👋, I'm Rick Prime</h1>
 <h3 align="center">💻 Frontend / Backend Developer | 🚀 Open Source Enthusiast</h3>
 
 <p align="center">
